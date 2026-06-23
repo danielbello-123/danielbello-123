@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá, eu sou [daniel]
 
-<!--
-**danielbello-123/danielbello-123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
+Sou estudante e estou aprendendo programação.
 
-Here are some ideas to get you started:
+## Tecnologias que estou estudando
+- HTML
+- CSS
+- JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Objetivos
+	## metade de algo para quem não tem nada e o dobro
+## Contato
+- E-mail: daniel.bello@escola.pr.gov.br
+
+
+
+
+
+
+
